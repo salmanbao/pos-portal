@@ -1,5 +1,6 @@
 node_modules
 build
+artifacts
 .DS_Store
 
 # Committing artifacts so they can be accessed from other projects
@@ -21,3 +22,4 @@ tenderly.yaml
 contracts/ChainConstants.sol
 
 contracts/dump.json
+config.bat

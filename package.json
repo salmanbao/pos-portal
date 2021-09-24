@@ -10,7 +10,7 @@
     "bor:clean": "cd test-blockchain && bash stop-docker.sh",
     "truffle": "truffle",
     "hardhat": "hardhat",
-    "build": "hardhat clean && hardhat compile",
+    "build": "node init && hardhat clean && hardhat compile",
     "migrate:2": "truffle migrate --network root --f 2 --to 2",
     "migrate:3": "truffle migrate --network child --f 3 --to 3",
     "migrate:4": "truffle migrate --network root --f 4 --to 4",
